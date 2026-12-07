@@ -1,5 +1,6 @@
 ## Seoha Kim 
-My research focuses on interpreting human behavior and social interactions from audiovisual observations, with interests in theory of mind (ToM), nonverbal behavior modeling, and social dynamics understanding and prediction. In the long term, I hope to develop socially intelligent embodied agents, such as humanoid robots, that can consider both physical and social contexts and collaborate with people in everyday life.
+My research focuses on understanding and modeling human behavior and social interactions from audiovisual observations, with interests in theory of mind (ToM), nonverbal behavior modeling, and group dynamics. 
+My long-term goal is to integrate these capabilities through social world models that enable embodied agents to anticipate and adapt to evolving social interactions and collaborate with people in everyday life.
 
 ### 🎓 Education
 - Graduate Researcher in Computing and Information Systems, University of Melbourne ```2026.2 ~ 2027.8```
